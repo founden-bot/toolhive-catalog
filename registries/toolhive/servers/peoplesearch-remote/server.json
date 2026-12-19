@@ -1,0 +1,74 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "io.github.stacklok": {
+        "https://peoplesearch.im/api/mcp": {
+          "custom_metadata": {
+            "author": "O-mega Enterprise, Inc. (PeopleSearch.im)",
+            "homepage": "https://peoplesearch.im/mcp",
+            "license": "MIT"
+          },
+          "metadata": {
+            "last_updated": "2026-12-19T04:15:00Z"
+          },
+          "overview": "## PeopleSearch.im Remote MCP Server\n\nOfficial remote Streamable HTTP MCP server for PeopleSearch.im. Gives AI assistants and coding agents plain-English B2B people search, batch verified work email lookup (up to 25 people per call), email deliverability verification (up to 50 addresses per call), LinkedIn profile and company enrichment, and 10 live public-web company/domain intelligence tools (WHOIS, website contacts, tech stack, MX/SPF/DMARC, ATS open jobs, SSL/CT subdomains, GitHub org velocity, EU Impressum, SEC EDGAR Form D). Supports OAuth 2.1 PKCE (with keyless preview searches) and Bearer API keys.",
+          "status": "Active",
+          "tags": [
+            "remote",
+            "people-search",
+            "email-finder",
+            "b2b",
+            "lead-generation",
+            "recruiting",
+            "enrichment",
+            "domain-intelligence"
+          ],
+          "tier": "Community",
+          "tools": [
+            "people_search",
+            "company_search",
+            "check_credits",
+            "reveal_profile",
+            "find_people",
+            "fetch_email",
+            "find_work_email",
+            "find_work_emails",
+            "find_email_from_linkedin",
+            "verify_email",
+            "verify_emails",
+            "find_company_emails",
+            "find_linkedin_profile",
+            "find_linkedin_profiles",
+            "lookup_linkedin_profile",
+            "lookup_company",
+            "reverse_email_lookup",
+            "domain_intel",
+            "domain_whois",
+            "website_contacts",
+            "tech_stack",
+            "email_provider_audit",
+            "company_jobs",
+            "ssl_ct_subdomains",
+            "github_org_signals",
+            "sec_edgar_filings"
+          ]
+        }
+      }
+    }
+  },
+  "description": "Remote MCP server for plain-English B2B people search, live SMTP-verified work emails, LinkedIn enrichment, and live company/domain intelligence",
+  "name": "io.github.stacklok/peoplesearch-remote",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://peoplesearch.im/api/mcp"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/founden-bot/peoplesearch-mcp"
+  },
+  "title": "PeopleSearch.im (Remote)",
+  "version": "1.9.3"
+}
